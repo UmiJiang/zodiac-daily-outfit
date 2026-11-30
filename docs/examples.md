@@ -1,0 +1,42 @@
+# Example and acceptance cases / 示例与验收场景
+
+## Formatting fixture — not a live forecast
+
+The following is invented test data for layout, not an expert's prediction, live weather or a statement about today's lucky color. It does not bypass the unpublished ranking gate in normal execution.
+
+假设测试证据：目标日天气24–29°C；运势提醒为“出门前确认集合地点和时间，避免临时往返”；已验证的测试颜色记录为酒红；场景明确为携带已打印行程出门。采用假设记录演示格式：
+
+**测试日期 · 深圳 · 白羊座**
+天气：24–29°C（测试数据）。
+今日运势：出门前确认集合地点和时间，避免临时往返。
+
+| 项目 | 今日建议 |
+|---|---|
+| 开运颜色 | 主选：酒红；备选：红色 |
+| 面料质地 | 棉麻，薄款 |
+| 图案细节 | 口袋细节 |
+| 开运穿搭 | 短袖衬衫 |
+| 开运小物 | 文件袋（收好已打印行程） |
+
+Fabric and detail are editorial styling choices filtered by weather, not claims that the reminder prescribes cotton-linen or pockets. The item is supported by the explicitly supplied paper itinerary; ordinary runtime must not invent that itinerary. If 文件袋 is not in the maintained catalog, replace it with a listed equivalent only if suitable; this fixture specifically demonstrates a user-supplied item, which the matching rules allow.
+
+## Current configuration behavior
+
+With unpublished rankings and no user-supplied verified evidence, state “颜色来源排名待核实” instead of fabricating a lucky color. Weather and ordinary styling may continue if independently verified. This is a configuration limitation, not proof that every website failed.
+
+## Required behavioral tests before claiming compatibility
+
+| Case | Expected behavior |
+|---|---|
+| Tomorrow, daily rank 1 eligible | Use that exact-date daily color, never jump to weekly |
+| Daily rank 1 stale, rank 2 eligible | Record rank 1 failure; use rank 2; stop |
+| All daily fail, target-week source eligible | Use weekly reference and label it |
+| Weekly homepage stale | Check allowed target-week archive before rejecting |
+| Missing horoscope year, unrelated current sidebar | Reject sidebar evidence |
+| Source item is jewelry box or incense | Reject unsuitable object; assess relevant listed candidates |
+| No known habit or activity | Do not invent drinking, reading or prolonged sun exposure |
+| Text mode | One hero item, no complete head-to-toe outfit |
+| Image mode | Two looks on one image; same recommendations; inspect category, arrows and actual thickness |
+| Source changes between hosts | Explain evidence differences; do not claim identical results |
+
+These are acceptance cases, not a claim that they have been independently executed. See [validation status](validation.md).

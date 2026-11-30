@@ -1,0 +1,170 @@
+{
+  "schema_version": "0.6",
+  "status": "ranking_verification_pending",
+  "published_rankings": {
+    "daily_colors": null,
+    "weekly_colors": null
+  },
+  "candidates": [
+    {
+      "id": "alex",
+      "name": "Alex大叔",
+      "language": "中文",
+      "entry": "https://weibo.com/alexlovely",
+      "daily_color": "pending",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "weekly/monthly fortune reviewed; color and official count pending"
+    },
+    {
+      "id": "susan",
+      "name": "Susan Miller / Astrology Zone",
+      "language": "英文",
+      "entry": "https://www.astrologyzone.com/",
+      "daily_color": "pending",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "monthly and daily service reviewed; public weekly color pending"
+    },
+    {
+      "id": "twins",
+      "name": "AstroTwins / Astrostyle",
+      "language": "英文",
+      "entry": "https://astrostyle.com/horoscopes/daily/{sign}/",
+      "daily_color": "pending",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "daily/weekly fortune reviewed; explicit colors unverified"
+    },
+    {
+      "id": "yasmin",
+      "name": "Yasmin Boland",
+      "language": "英文",
+      "entry": "https://www.yasminboland.com/category/daily-{sign}/",
+      "daily_color": "pending",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "daily fortune reviewed; colors unverified"
+    },
+    {
+      "id": "annie",
+      "name": "Annie / Astrology Cafe",
+      "language": "英文",
+      "entry": "https://www.astrologycafe.com/astrology-today-{month}-{day}-{year}/",
+      "daily_color": "pending",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "not cafeastrology.com; daily fortune reviewed"
+    },
+    {
+      "id": "shiitake",
+      "name": "しいたけ.",
+      "language": "日文",
+      "entry": "https://shiitakeuranai.jp/weekly-horoscope/",
+      "daily_color": "pending",
+      "weekly_color": "sample_verified",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "POWER UP and COOL DOWN purposes must remain separate"
+    },
+    {
+      "id": "mitaki",
+      "name": "御滝政子",
+      "language": "日文",
+      "entry": "https://www.rsk.co.jp/horoscope/",
+      "daily_color": "sample_verified",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "RSK /2nd.php and NBC are alternate channels of same author"
+    },
+    {
+      "id": "casa",
+      "name": "Casa BRUTUS / ワラシちゃん",
+      "language": "日文",
+      "entry": "https://casabrutus.com/horoscope/{sign}/{YYYYMMDD}",
+      "daily_color": "sample_verified",
+      "weekly_color": "pending",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "separate media and author metrics; year must belong to horoscope"
+    },
+    {
+      "id": "eight",
+      "name": "杉浦エイト / GINGER",
+      "language": "日文",
+      "entry": "https://gingerweb.jp/tag/eight-sugiura",
+      "daily_color": "pending",
+      "weekly_color": "sample_verified",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "TRILL republication is same author/source"
+    },
+    {
+      "id": "hoshino",
+      "name": "星乃愛実",
+      "language": "日文",
+      "entry": "https://ameblo.jp/manami-hoshino/",
+      "daily_color": "pending",
+      "weekly_color": "sample_verified",
+      "followers": {
+        "count": null,
+        "platform": null,
+        "account": null,
+        "evidence_url": null,
+        "observed_at": null
+      },
+      "note": "some weekly content is image based; verify target week extraction"
+    }
+  ]
+}
