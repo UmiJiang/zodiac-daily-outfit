@@ -24,4 +24,4 @@
 ## 参考与改动
 部分结构改写自 clawic/skills 的 Fashion / styling.md：比例、衣物轮廓、鞋包与外套的完成检查。原作者 Ivan G. Davila，2026，MIT。来源：
 https://github.com/clawic/skills/blob/main/skills/fashion/styling.md
-许可证与声明见 [第三方声明](third-party-notices.md)。Auri 已删去体型修饰、肤色诊断和潮流阶段判断；新增幸运色落点、天气优先、双方案差异及审美检查。上述均为编辑启发，不是专家认证或验证过的固定公式。
+许可证与声明见 [第三方声明](third-party-notices.md)。本技能 已删去体型修饰、肤色诊断和潮流阶段判断；新增幸运色落点、天气优先、双方案差异及审美检查。上述均为编辑启发，不是专家认证或验证过的固定公式。

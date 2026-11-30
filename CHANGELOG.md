@@ -1,6 +1,14 @@
 # Changelog
 
-## 0.6.0-rc1 — 2026-11-30 — public preview
+## 0.6.1-rc1 — 2026-11-30 — preview update
+
+- Renamed project and skill identifier to zodiac-daily-outfit / 星座每日开运穿搭.
+- Published daily/weekly rankings for a verified subset with primary account evidence and rounded-count labels.
+- Fixed per-page RSK date checks, same-author channel fallback, target-date alignment and URL-template guidance.
+- Retained pending global candidates without blocking operational rankings.
+
+
+## 0.6.1-rc1 — 2026-11-30 — public preview
 
 - Prepared self-contained public candidate with Chinese and English README.
 - Corrected all target dates, including tomorrow, to daily-color-first selection with weekly fallback only after all daily sources fail.

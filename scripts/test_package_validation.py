@@ -24,6 +24,11 @@ class PackageTests(unittest.TestCase):
         data=json.loads(file.read_text());data['published_rankings']['daily_colors']=[data['candidates'][0]['id']]
         file.write_text(json.dumps(data))
         self.assertTrue(any('follower evidence' in e for e in validate(self.root)))
+    def test_null_ranking_fails(self):
+        file=self.root/'references/source-candidates.json'
+        data=json.loads(file.read_text());data['published_rankings']['daily_colors']=None
+        file.write_text(json.dumps(data))
+        self.assertTrue(any('Unpublished ranking' in e for e in validate(self.root)))
     def test_reversed_verified_ranking_fails(self):
         file=self.root/'references/source-candidates.json';data=json.loads(file.read_text())
         selected=data['candidates'][:2]

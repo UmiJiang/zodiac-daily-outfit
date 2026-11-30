@@ -67,7 +67,7 @@
 分类表只说明“有哪些”，不证明任何款式能开运；占星来源与转译依据仍按每日规则处理。
 
 ## 资料与状态
-初次核对：2026-10-26；通俗化修订：2026-10-27。主参考为百科条目；表中中文归组、推荐条件和补充常用名由 Auri 整理，不照搬原文描述。
+初次核对：2026-10-26；通俗化修订：2026-10-27。主参考为百科条目；表中中文归组、推荐条件和补充常用名由 本技能 整理，不照搬原文描述。
 - [上装](https://en.wikipedia.org/wiki/Top_(clothing))、[外套目录](https://en.wikipedia.org/wiki/Outerwear)：基础类别与结构。
 - [裤装](https://en.wikipedia.org/wiki/Trousers)、[短裤](https://en.wikipedia.org/wiki/Shorts)：用途、裤型与长度不应混为唯一分类轴。
 - [半身裙](https://en.wikipedia.org/wiki/Skirt)、[连衣裙](https://en.wikipedia.org/wiki/Dress)：轮廓与长度。

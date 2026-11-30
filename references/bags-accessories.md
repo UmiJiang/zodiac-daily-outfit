@@ -27,4 +27,4 @@
 ## 分类参考
 - [Handbag · Wikipedia](https://en.wikipedia.org/wiki/Handbag)：包的类型与使用方式参考。
 - [List of hat styles · Wikipedia](https://en.wikipedia.org/wiki/List_of_hat_styles)：帽型核名参考。
-中文分组由 Auri 按常见表达整理，非电商全量清单，也不是物品能带来好运的证据。
+中文分组由 本技能按常见表达整理，非电商全量清单，也不是物品能带来好运的证据。

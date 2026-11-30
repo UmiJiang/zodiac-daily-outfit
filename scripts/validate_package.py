@@ -34,7 +34,8 @@ def validate(root):
         if len(ids)!=len(set(ids)):errors.append('Duplicate candidate ID')
         for key,cap in [('daily_colors','daily_color'),('weekly_colors','weekly_color')]:
             rank=data['published_rankings'][key]
-            if rank is None:continue
+            if rank is None:
+                errors.append('Unpublished ranking: '+key);continue
             if not isinstance(rank,list) or not rank or len(rank)!=len(set(rank)):
                 errors.append('Invalid ranking: '+key);continue
             expected=[]
@@ -54,5 +55,5 @@ if __name__=='__main__':
     for error in errors:print('FAIL:',error)
     if not errors:
         print('PASS: structure, local links, private paths, ranking metadata')
-        print('Unpublished rankings remain pending. Live/behavioral compatibility not tested.')
+        print('Published subset rankings validated. Independent live/cross-agent compatibility not tested.')
     sys.exit(bool(errors))

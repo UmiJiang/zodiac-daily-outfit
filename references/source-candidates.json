@@ -1,9 +1,16 @@
 {
-  "schema_version": "0.6",
-  "status": "ranking_verification_pending",
+  "schema_version": "0.6.1",
+  "status": "published_verified_subset",
   "published_rankings": {
-    "daily_colors": null,
-    "weekly_colors": null
+    "daily_colors": [
+      "prem",
+      "mitaki"
+    ],
+    "weekly_colors": [
+      "prem",
+      "shiitake",
+      "eight"
+    ]
   },
   "candidates": [
     {
@@ -20,7 +27,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "weekly/monthly fortune reviewed; color and official count pending"
+      "note": "weekly/monthly fortune reviewed; color and official count pending",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "susan",
@@ -36,7 +44,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "monthly and daily service reviewed; public weekly color pending"
+      "note": "monthly and daily service reviewed; public weekly color pending",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "twins",
@@ -52,7 +61,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "daily/weekly fortune reviewed; explicit colors unverified"
+      "note": "daily/weekly fortune reviewed; explicit colors unverified",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "yasmin",
@@ -68,7 +78,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "daily fortune reviewed; colors unverified"
+      "note": "daily fortune reviewed; colors unverified",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "annie",
@@ -84,7 +95,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "not cafeastrology.com; daily fortune reviewed"
+      "note": "not cafeastrology.com; daily fortune reviewed",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "shiitake",
@@ -92,31 +104,62 @@
       "language": "日文",
       "entry": "https://shiitakeuranai.jp/weekly-horoscope/",
       "daily_color": "pending",
-      "weekly_color": "sample_verified",
+      "weekly_color": "verified",
       "followers": {
-        "count": null,
-        "platform": null,
-        "account": null,
-        "evidence_url": null,
-        "observed_at": null
+        "count": 224000,
+        "displayed": "22.4万",
+        "approximate": true,
+        "platform": "Instagram",
+        "account": "shiitake7919",
+        "evidence_url": "https://www.instagram.com/shiitake7919/",
+        "observed_at": "2026-11-30",
+        "verification_method": "Directly read public profile in browser UI",
+        "scope": "largest directly checked official account, not claimed exhaustive platform audit"
       },
-      "note": "POWER UP and COOL DOWN purposes must remain separate"
+      "note": "POWER UP and COOL DOWN purposes must remain separate",
+      "weekly_channels": [
+        "https://shiitakeuranai.jp/weekly-horoscope/"
+      ],
+      "timezone": "Asia/Tokyo",
+      "capability_evidence": {
+        "weekly": [
+          "https://shiitakeuranai.jp/weekly-horoscope/2026-11-30/aries/"
+        ],
+        "identity": "https://shiitakeuranai.jp/weekly-horoscope/"
+      }
     },
     {
       "id": "mitaki",
       "name": "御滝政子",
       "language": "日文",
       "entry": "https://www.rsk.co.jp/horoscope/",
-      "daily_color": "sample_verified",
+      "daily_color": "verified",
       "weekly_color": "pending",
       "followers": {
-        "count": null,
-        "platform": null,
-        "account": null,
-        "evidence_url": null,
-        "observed_at": null
+        "count": 1230,
+        "displayed": "1.23K",
+        "approximate": true,
+        "platform": "YouTube",
+        "account": "UC6MevsL8n9F6LRrWqwaJREQ",
+        "evidence_url": "https://www.youtube.com/channel/UC6MevsL8n9F6LRrWqwaJREQ",
+        "observed_at": "2026-11-30",
+        "verification_method": "Directly read public profile in browser UI",
+        "scope": "largest directly checked official account, not claimed exhaustive platform audit"
       },
-      "note": "RSK /2nd.php and NBC are alternate channels of same author"
+      "note": "RSK /2nd.php and NBC are alternate channels of same author",
+      "daily_channels": [
+        "https://www.rsk.co.jp/horoscope/",
+        "https://www.rsk.co.jp/horoscope/2nd.php",
+        "https://www.nbc-nagasaki.co.jp/horoscope/"
+      ],
+      "timezone": "Asia/Tokyo",
+      "capability_evidence": {
+        "daily": [
+          "https://www.rsk.co.jp/horoscope/",
+          "https://www.nbc-nagasaki.co.jp/horoscope/"
+        ],
+        "identity": "https://www.mitaki-masako.net/"
+      }
     },
     {
       "id": "casa",
@@ -132,7 +175,8 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "separate media and author metrics; year must belong to horoscope"
+      "note": "Explicit daily colors previously sampled; no verifiable author follower account, current target page unreadable. Publisher followers must not impersonate author followers.",
+      "ranking_status": "pending_not_in_runtime_ranking"
     },
     {
       "id": "eight",
@@ -140,15 +184,30 @@
       "language": "日文",
       "entry": "https://gingerweb.jp/tag/eight-sugiura",
       "daily_color": "pending",
-      "weekly_color": "sample_verified",
+      "weekly_color": "verified",
       "followers": {
-        "count": null,
-        "platform": null,
-        "account": null,
-        "evidence_url": null,
-        "observed_at": null
+        "count": 1742,
+        "displayed": "1742",
+        "approximate": false,
+        "platform": "Instagram",
+        "account": "eight_sugiura",
+        "evidence_url": "https://www.instagram.com/eight_sugiura/",
+        "observed_at": "2026-11-30",
+        "verification_method": "Directly read public profile in browser UI",
+        "scope": "largest directly checked official account, not claimed exhaustive platform audit"
       },
-      "note": "TRILL republication is same author/source"
+      "note": "TRILL republication is same author/source",
+      "weekly_channels": [
+        "https://gingerweb.jp/tag/eight-sugiura"
+      ],
+      "timezone": "Asia/Tokyo",
+      "capability_evidence": {
+        "weekly": [
+          "https://gingerweb.jp/trend/article/lifestyle/20260831-lucky-coloritem-205",
+          "https://gingerweb.jp/trend/article/lifestyle/20261005-lucky-coloritem-210"
+        ],
+        "identity": "https://inredweb.jp/editor/18460/"
+      }
     },
     {
       "id": "hoshino",
@@ -164,7 +223,46 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "some weekly content is image based; verify target week extraction"
+      "note": "some weekly content is image based; verify target week extraction",
+      "ranking_status": "pending_not_in_runtime_ranking"
+    },
+    {
+      "id": "prem",
+      "name": "Dr. Prem Kumar Sharma",
+      "language": "英文",
+      "entry": "https://www.premastrologer.com/daily-forecast.html",
+      "daily_color": "verified",
+      "weekly_color": "verified",
+      "followers": {
+        "count": 351000,
+        "displayed": "35.1万",
+        "approximate": true,
+        "platform": "Instagram",
+        "account": "premastrologer",
+        "evidence_url": "https://www.instagram.com/premastrologer/",
+        "observed_at": "2026-11-30",
+        "verification_method": "Directly read public profile in browser UI",
+        "scope": "largest directly checked official account, not claimed exhaustive platform audit"
+      },
+      "note": "Official daily and weekly sun-sign forecasts contain explicit colors. Both rolling pages can be stale; require exact target validity. Do not attribute unsigned HT Astro content to this author.",
+      "daily_channels": [
+        "https://www.premastrologer.com/daily-forecast.html"
+      ],
+      "weekly_channels": [
+        "https://www.premastrologer.com/weekly-forecast.html"
+      ],
+      "timezone": "Asia/Kolkata",
+      "capability_evidence": {
+        "daily": [
+          "https://www.premastrologer.com/daily-forecast.html"
+        ],
+        "weekly": [
+          "https://www.premastrologer.com/weekly-forecast.html"
+        ],
+        "sun_sign": "https://www.premastrologer.com/daily-forecast.html"
+      }
     }
-  ]
+  ],
+  "ranking_version": "2026-11-30.1",
+  "ranking_scope": "Verified eligible subset, not a complete global popularity ranking; use highest directly checked official account per author, no platform totals. Approximate displayed counts stay approximate."
 }

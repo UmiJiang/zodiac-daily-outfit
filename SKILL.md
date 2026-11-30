@@ -1,12 +1,12 @@
 ---
-name: auri-daily-style
+name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Offer text by default or an optional two-look image without people.
 license: MIT
 metadata:
-  version: 0.6.0-rc1
+  version: 0.6.1-rc1
 ---
 
-# Auri Daily Style
+# Zodiac Daily Outfit
 
 Use broad internal catalogs to return a small, practical result. Astrology is entertainment, not a scientific forecast. Do not calculate charts, scores or lucky numbers.
 
@@ -20,7 +20,7 @@ Read [source policy](references/source-registry.md) and [candidate data](referen
 
 **Every target date, including tomorrow: traverse the published daily-color ranking in order. Stop at the first eligible source explicitly covering that date. Only after every daily source fails, traverse the weekly-color ranking for a period covering that date. Label weekly fallback as weekly reference.** Never start tomorrow at weekly colors, rotate authors for novelty, or treat yesterday's color as tomorrow's.
 
-Daily and weekly color rankings are separate, versioned lists based on verified official follower counts. Runtime agents must not reorder them. **This release candidate has unpublished color rankings (`null`), not verified operational rankings.** Report that configuration gap; do not treat candidate order as ranking or claim to have exhausted unconfigured sources. Continue weather-aware ordinary styling, clearly identifying unverified fields. Source population and ranking publication require maintenance, not ad hoc runtime invention.
+Daily and weekly color rankings are separate, versioned lists in the candidate data. Version `2026-11-30.1` publishes a verified subset: daily `prem → mitaki`; weekly `prem → shiitake → eight`. Follow each author's fixed channel order in the source policy. Counts are directly checked public official-account snapshots; rounded displays remain approximate. This is not an exhaustive global popularity ranking or an accuracy ranking. Pending candidates are not runtime fallbacks. A missing/null ranking is a configuration error; the supplied version has nonempty rankings and must actually query them. Source samples prove color capability, not freshness for the target date.
 
 Fortune text has its own editorial order in the source policy. Select the first eligible source, then summarize its first applicable concrete action within 50 Chinese characters (or a similarly short sentence in the user's language). Retain its object and action; do not combine authors or substitute generic reassurance. Colors are separately sourced, not inferred from the reminder. Verify dates in the relevant horoscope body or its metadata, not unrelated sidebar dates. Keep concise evidence records in the conversation; never reconstruct unperformed searches.
 

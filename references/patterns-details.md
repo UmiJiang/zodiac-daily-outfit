@@ -86,4 +86,4 @@
 - [Pleat](https://en.wikipedia.org/wiki/Pleat)：褶裥及其在不同衣物上的应用；不展开专门褶法名。
 - [Embroidery](https://en.wikipedia.org/wiki/Embroidery)：刺绣属于装饰工艺，不等同印花。
 - [Color-blocking](https://en.wikipedia.org/wiki/Color_blocking)：色块配色参考。
-表格名称、中文分组、合理位置与筛选规则由 Auri 整理；百科只用于概念核对，不是“今天必须选这个元素”的证据。来源未规定的选择保留为 Auri 转译，不伪造星座与图案对应定律。
+表格名称、中文分组、合理位置与筛选规则由 本技能 整理；百科只用于概念核对，不是“今天必须选这个元素”的证据。来源未规定的选择保留为 本技能 转译，不伪造星座与图案对应定律。

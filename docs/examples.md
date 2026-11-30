@@ -2,7 +2,7 @@
 
 ## Formatting fixture — not a live forecast
 
-The following is invented test data for layout, not an expert's prediction, live weather or a statement about today's lucky color. It does not bypass the unpublished ranking gate in normal execution.
+The following is invented test data for layout, not an expert's prediction, live weather or a statement about today's lucky color. It is separate from live ranked source selection.
 
 假设测试证据：目标日天气24–29°C；运势提醒为“出门前确认集合地点和时间，避免临时往返”；已验证的测试颜色记录为酒红；场景明确为携带已打印行程出门。采用假设记录演示格式：
 
@@ -22,7 +22,7 @@ Fabric and detail are editorial styling choices filtered by weather, not claims 
 
 ## Current configuration behavior
 
-With unpublished rankings and no user-supplied verified evidence, state “颜色来源排名待核实” instead of fabricating a lucky color. Weather and ordinary styling may continue if independently verified. This is a configuration limitation, not proof that every website failed.
+The package now supplies nonempty daily and weekly rankings. Execute them; do not retain the old null-ranking gate. If all valid target-date daily sources fail, check the target week's ranked sources before reporting missing color. A missing ranking in a damaged install is a configuration error, not evidence that every source failed.
 
 ## Required behavioral tests before claiming compatibility
 

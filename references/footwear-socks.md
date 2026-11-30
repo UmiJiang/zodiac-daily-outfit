@@ -45,7 +45,7 @@
 候选范围丰富，日常输出仍只给一个单品；不能用“袜子+鞋+裤子”凑成一个建议。
 
 ## 资料与状态
-初次核对：2026-10-26；通俗化修订：2026-10-27。中文名称、歧义处理与启用条件为 Auri 整理。
+初次核对：2026-10-26；通俗化修订：2026-10-27。中文名称、歧义处理与启用条件为 本技能 整理。
 - [鞋](https://en.wikipedia.org/wiki/Shoe)、[靴](https://en.wikipedia.org/wiki/Boot)：普通、运动、正式、舞蹈等维度，以及款型可交叉。
 - [鞋型目录](https://en.wikipedia.org/wiki/List_of_shoe_styles)：扩展款型入口，未对每个链出页面逐篇核验。
 - [袜](https://en.wikipedia.org/wiki/Sock)、[袜类](https://en.wikipedia.org/wiki/Hosiery)：长度、结构与用途。
