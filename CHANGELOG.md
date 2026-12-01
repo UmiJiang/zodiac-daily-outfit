@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.2-rc1 — 2026-12-01 — global source expansion
+
+- Added Chinese-language Xiao Meng to daily and weekly rankings with official Facebook follower evidence and fixed alternate channels.
+- Added US author Susyn Blair-Hunt to weekly rankings; weekly affirmation colors are never treated as daily colors.
+- Retained Pandora as a pending extraction candidate despite verified follower evidence.
+- Updated all current source policy/ranking summaries and kept date-first fallback unchanged.
+
+
 ## 0.6.1-rc1 — 2026-11-30 — preview update
 
 - Renamed project and skill identifier to zodiac-daily-outfit / 星座每日开运穿搭.

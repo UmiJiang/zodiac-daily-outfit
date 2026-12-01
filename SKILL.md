@@ -3,7 +3,7 @@ name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Offer text by default or an optional two-look image without people.
 license: MIT
 metadata:
-  version: 0.6.1-rc1
+  version: 0.6.2-rc1
 ---
 
 # Zodiac Daily Outfit
@@ -20,9 +20,9 @@ Read [source policy](references/source-registry.md) and [candidate data](referen
 
 **Every target date, including tomorrow: traverse the published daily-color ranking in order. Stop at the first eligible source explicitly covering that date. Only after every daily source fails, traverse the weekly-color ranking for a period covering that date. Label weekly fallback as weekly reference.** Never start tomorrow at weekly colors, rotate authors for novelty, or treat yesterday's color as tomorrow's.
 
-Daily and weekly color rankings are separate, versioned lists in the candidate data. Version `2026-11-30.1` publishes a verified subset: daily `prem → mitaki`; weekly `prem → shiitake → eight`. Follow each author's fixed channel order in the source policy. Counts are directly checked public official-account snapshots; rounded displays remain approximate. This is not an exhaustive global popularity ranking or an accuracy ranking. Pending candidates are not runtime fallbacks. A missing/null ranking is a configuration error; the supplied version has nonempty rankings and must actually query them. Source samples prove color capability, not freshness for the target date.
+Daily and weekly color rankings are separate, versioned lists in the candidate data. Version `2026-12-01.1` publishes a verified subset: daily `prem → xiaomeng → mitaki`; weekly `prem → shiitake → xiaomeng → susyn → eight`. Follow each author's fixed channel order in the source policy. Counts are directly checked public official-account snapshots; rounded displays remain approximate. This is not an exhaustive global popularity ranking or an accuracy ranking. Pending candidates are not runtime fallbacks. A missing/null ranking is a configuration error; the supplied version has nonempty rankings and must actually query them. Source samples prove color capability, not freshness for the target date.
 
-Fortune text has its own editorial order in the source policy. Select the first eligible source, then summarize its first applicable concrete action within 50 Chinese characters (or a similarly short sentence in the user's language). Retain its object and action; do not combine authors or substitute generic reassurance. Colors are separately sourced, not inferred from the reminder. Verify dates in the relevant horoscope body or its metadata, not unrelated sidebar dates. Keep concise evidence records in the conversation; never reconstruct unperformed searches.
+Fortune text has its own editorial order in the source policy. Select the first eligible source, then summarize its first applicable concrete action within 50 Chinese characters (or a similarly short sentence in the user's language). Retain its object and action; do not combine authors or substitute generic reassurance. Colors are separately sourced, not inferred from the reminder. A color in a daily page’s explicitly weekly theme remains weekly; source-page frequency does not override field scope. Verify dates in the relevant horoscope body or its metadata, not unrelated sidebar dates. Keep concise evidence records in the conversation; never reconstruct unperformed searches.
 
 ## Select recommendations
 Read [matching rules](references/matching-rules.md) and the relevant tables via [catalog](references/catalog.md). Read [everyday items](references/everyday-items.md) for the small-item field and [colors](references/colors.md) for naming.

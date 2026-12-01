@@ -37,4 +37,17 @@ class PackageTests(unittest.TestCase):
         data['published_rankings']['daily_colors']=[c['id'] for c in reversed(selected)]
         file.write_text(json.dumps(data))
         self.assertTrue(any('Wrong ranking' in e for e in validate(self.root)))
+    def test_weekly_theme_cannot_be_promoted_to_daily(self):
+        file=self.root/'references/source-candidates.json';data=json.loads(file.read_text())
+        item=next(c for c in data['candidates'] if c['id']=='susyn')
+        item['daily_color']='verified';item['daily_channels']=item['weekly_channels']
+        data['published_rankings']['daily_colors']=['susyn']
+        file.write_text(json.dumps(data))
+        self.assertTrue(any('Weekly theme used as daily' in e for e in validate(self.root)))
+    def test_ranked_source_requires_runtime_channels(self):
+        file=self.root/'references/source-candidates.json';data=json.loads(file.read_text())
+        item=next(c for c in data['candidates'] if c['id']=='xiaomeng')
+        item['daily_channels']=[]
+        file.write_text(json.dumps(data))
+        self.assertTrue(any('Missing runtime channels' in e for e in validate(self.root)))
 if __name__=='__main__':unittest.main()

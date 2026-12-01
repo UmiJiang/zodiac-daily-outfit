@@ -46,6 +46,9 @@ def validate(root):
                 if type(count) is not int or count<0 or not all(f.get(k) for k in ['platform','account','evidence_url','observed_at']):
                     errors.append('Missing follower evidence: '+sid);continue
                 if item.get(cap)!='verified':errors.append('Unverified color capability: '+sid)
+                if key=='daily_colors' and item.get('color_scope')=='weekly_theme_only':errors.append('Weekly theme used as daily color: '+sid)
+                channel_key='daily_channels' if key=='daily_colors' else 'weekly_channels'
+                if not item.get(channel_key):errors.append('Missing runtime channels: '+sid)
                 expected.append((-count,sid))
             if len(expected)==len(rank) and [sid for _,sid in sorted(expected)]!=rank:errors.append('Wrong ranking order: '+key)
     except (ValueError,KeyError,TypeError,OSError) as exc:errors.append('Invalid source data: '+str(exc))

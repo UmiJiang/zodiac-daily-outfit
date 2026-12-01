@@ -1,11 +1,11 @@
 # Validation status / 验证状态
 
-Release candidate: 0.6.1-rc1, prepared 2026-11-30.
+Release candidate: 0.6.2-rc1, updated 2026-12-01.
 
 | Check | Status |
 |---|---|
 | Local package validator | Passed: structure, links, private paths, ranking metadata |
-| Validator regression tests | 6/6 passed: null ranking, missing reference, private path, unverified ranking, reversed ranking, valid candidate |
+| Validator regression tests | 8/8 passed: null ranking, missing reference, private path, unverified ranking, reversed ranking, valid candidate, weekly-theme scope, required runtime channels |
 | Official skill-creator validator | Not run successfully: current Python lacks PyYAML |
 | Fresh installation into another agent | Not tested for this candidate |
 | Live daily/weekly color selection | Ranking metadata published; rolling-page/dated-source observations documented; independent live cross-agent test pending |

@@ -37,6 +37,8 @@ The package now supplies nonempty daily and weekly rankings. Execute them; do no
 | No known habit or activity | Do not invent drinking, reading or prolonged sun exposure |
 | Text mode | One hero item, no complete head-to-toe outfit |
 | Image mode | Two looks on one image; same recommendations; inspect category, arrows and actual thickness |
+| Daily page repeats weekly Themes Color | Keep weekly scope; never use as daily color |
+| Author profile has many followers but image color unreadable | Keep pending; popularity alone does not establish color eligibility |
 | Source changes between hosts | Explain evidence differences; do not claim identical results |
 
 These are acceptance cases, not a claim that they have been independently executed. See [validation status](validation.md).

@@ -6,7 +6,7 @@
 
 A small daily decision aid: a short horoscope reminder, a source-backed lucky color when available, one material, one detail, one outfit item and one everyday small item. An optional image mode presents two complete, person-free outfits on one magazine-style board.
 
-**Status: v0.6.1-rc1, public preview. Not yet independently validated across agents.** Version 2026-11-30.1 publishes a verified subset: two daily-color authors and three weekly-color authors, ordered by checked official-account audience snapshots. Other candidates remain pending. Source freshness must still be checked for each target date; coverage is not guaranteed. Astrology content is entertainment.
+**Status: v0.6.2-rc1, public preview. Not yet independently validated across agents.** Version 2026-12-01.1 publishes a verified subset: three daily-color authors and five weekly-color authors, ordered by checked official-account audience snapshots. Other candidates remain pending. Source freshness must still be checked for each target date; coverage is not guaranteed. Astrology content is entertainment.
 
 ## Why I made this
 
@@ -42,7 +42,7 @@ Required inputs: sun sign and city. Date defaults to local today. Preferences ar
 
 1. Obtain the release folder or ZIP and extract it as `zodiac-daily-outfit/`.
 2. Import that folder using your agent's supported skill installation mechanism. Preserve `references/` beside `SKILL.md`; a single pasted Markdown file loses supporting resources.
-3. Start a fresh conversation and ask the agent to use `zodiac-daily-outfit`. Verify the loaded version is `0.6.1-rc1` and ask the sample request above.
+3. Start a fresh conversation and ask the agent to use `zodiac-daily-outfit`. Verify the loaded version is `0.6.2-rc1` and ask the sample request above.
 4. On hosts without skill support, attach the full folder if supported and explicitly ask the agent to read the entrypoint and routed references. This fallback has not been compatibility-tested.
 
 Repository: [UmiJiang/zodiac-daily-outfit](https://github.com/UmiJiang/zodiac-daily-outfit). Download the whole repository, then rename the extracted directory to `zodiac-daily-outfit` to match the skill identifier. The folder name and skill identifier are both `zodiac-daily-outfit`. Consult your host's official installation documentation. Never assume a Markdown upload automatically installed every reference.

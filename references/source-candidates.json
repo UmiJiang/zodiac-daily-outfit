@@ -1,14 +1,17 @@
 {
-  "schema_version": "0.6.1",
+  "schema_version": "0.6.2",
   "status": "published_verified_subset",
   "published_rankings": {
     "daily_colors": [
       "prem",
+      "xiaomeng",
       "mitaki"
     ],
     "weekly_colors": [
       "prem",
       "shiitake",
+      "xiaomeng",
+      "susyn",
       "eight"
     ]
   },
@@ -44,8 +47,11 @@
         "evidence_url": null,
         "observed_at": null
       },
-      "note": "monthly and daily service reviewed; public weekly color pending",
-      "ranking_status": "pending_not_in_runtime_ranking"
+      "note": "This pass found an original static Scorpio gift guide mentioning burgundy, not a date-bound daily/weekly color. Keep pending; do not treat it as a changing daily color.",
+      "ranking_status": "pending_not_in_runtime_ranking",
+      "research_evidence": [
+        "https://www.astrologyzone.com/life-love/gift-guide-selecting-the-perfect-gift/scorpio-woman/"
+      ]
     },
     {
       "id": "twins",
@@ -261,8 +267,113 @@
         ],
         "sun_sign": "https://www.premastrologer.com/daily-forecast.html"
       }
+    },
+    {
+      "id": "xiaomeng",
+      "name": "小孟老師 / 清水孟",
+      "language": "中文",
+      "region": "Taiwan",
+      "entry": "https://www.facebook.com/mojon168/",
+      "daily_color": "verified",
+      "weekly_color": "verified",
+      "followers": {
+        "count": 82000,
+        "displayed": "8.2万",
+        "approximate": true,
+        "platform": "Facebook",
+        "account": "mojon168",
+        "evidence_url": "https://www.facebook.com/mojon168/",
+        "observed_at": "2026-12-01",
+        "verification_method": "Direct public page read in browser; page linked from official puremeng.com website",
+        "scope": "largest directly checked official account; no exhaustive platform claim"
+      },
+      "daily_channels": [
+        "https://www.facebook.com/mojon168/",
+        "https://www.marieclaire.com.tw/lifestyle/astrology",
+        "https://health.tvbs.com.tw/life/"
+      ],
+      "weekly_channels": [
+        "https://www.facebook.com/mojon168/",
+        "https://www.youtube.com/channel/UC4yuK2uKP3y5upFB6xgWz4Q"
+      ],
+      "channel_instructions": "Facebook original target-date post first. If inaccessible, locate explicitly credited 小孟老師 target-date articles on Marie Claire Taiwan, then TVBS 健康2.0; use their own article dates and sign blocks. Weekly fallback on the show official 命運好好玩 YouTube channel requires exact week, named 小孟老師 and explicit sign-specific color in public description/transcript/video. Publisher audiences do not count as author followers. Do not use publisher homepages or old sample URLs as target-date evidence.",
+      "timezone": "Asia/Taipei",
+      "color_scope": "Daily and weekly labels stay distinct; financial, health and negative-person predictions are not clothing guidance.",
+      "capability_evidence": {
+        "identity": "https://cn.puremeng.com/",
+        "daily": [
+          "https://www.facebook.com/mojon168/",
+          "https://www.marieclaire.com.tw/lifestyle/astrology/95011",
+          "https://health.tvbs.com.tw/life/367719"
+        ],
+        "weekly": [
+          "https://www.youtube.com/watch?v=yq7TxjTFDpM",
+          "https://www.youtube.com/watch?v=NLC4tD8Aczk"
+        ]
+      },
+      "note": "Original public Facebook post for 12/02 viewed during 2026-12-01 research; full publication year must still be checked at runtime. Publisher samples have full years. Do not copy finance advice or treat people labelled 小人 as factual threats."
+    },
+    {
+      "id": "susyn",
+      "name": "Susyn Blair-Hunt",
+      "language": "英文",
+      "region": "United States",
+      "entry": "https://susynblairhunt.com/",
+      "daily_color": "not_eligible_weekly_theme",
+      "weekly_color": "verified",
+      "followers": {
+        "count": 3361,
+        "displayed": "3,361 followers",
+        "approximate": false,
+        "platform": "LinkedIn",
+        "account": "susyn-blair-hunt-3bab8822",
+        "evidence_url": "https://www.linkedin.com/in/susyn-blair-hunt-3bab8822/",
+        "observed_at": "2026-12-01",
+        "verification_method": "Direct public Activity section in browser; profile name, role and website matched",
+        "scope": "largest directly checked official account; no exhaustive platform claim"
+      },
+      "weekly_channels": [
+        "https://susynblairhunt.com/"
+      ],
+      "channel_instructions": "Select target sun-sign horoscope from official site; locate the target-week dated archive, such as a page titled Sign Week of Month D through Month D, YYYY. Only use explicit Color in the Affirmation for this week/Themes block after full week and year are verified. Daily page may repeat weekly theme: never count that theme as daily color. A week page may contain isolated daily dress-color advice; do not promote the author to daily ranking from an occasional sentence. No paid subscription or login bypass.",
+      "color_scope": "weekly_theme_only",
+      "timezone": "not_declared",
+      "capability_evidence": {
+        "identity": "https://susynblairhunt.com/",
+        "weekly": [
+          "https://susynblairhunt.com/sagittarius-week-of-june-8-through-june-14-2026/"
+        ],
+        "daily_page_scope_example": "https://susynblairhunt.com/aries-horoscopes/"
+      },
+      "note": "American author supported by publisher author biography and matching LinkedIn. Public archive proves weekly color capability; archived June sample is not current-week evidence."
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora占星小巫",
+      "language": "中文",
+      "region": "China",
+      "entry": "https://weibo.com/panduolala",
+      "daily_color": "pending",
+      "weekly_color": "sample_verified_extraction_pending",
+      "followers": {
+        "count": 14770000,
+        "displayed": "1477万粉丝",
+        "approximate": true,
+        "platform": "Weibo",
+        "account": "panduolala / 1655890975",
+        "evidence_url": "https://weibo.com/panduolala",
+        "observed_at": "2026-12-01",
+        "verification_method": "Direct public author profile read in browser",
+        "scope": "largest directly checked official account; no exhaustive platform claim"
+      },
+      "ranking_status": "pending_content_extraction_not_in_runtime_ranking",
+      "capability_evidence": {
+        "identity": "https://weibo.com/panduolala",
+        "weekly_post": "https://www.sina.cn/news/detail/5358229691304810.html"
+      },
+      "note": "Original-platform 2026-10-26 post explicitly says sun-sign weekly lucky colors and carries image cards. Browser showed cards, but sign/color text could not be read reliably. Raw image request returned 403. Do not infer color from image pixels, accept aggregators as original evidence, or bypass access limits. Follower evidence alone does not establish runtime eligibility."
     }
   ],
-  "ranking_version": "2026-11-30.1",
+  "ranking_version": "2026-12-01.1",
   "ranking_scope": "Verified eligible subset, not a complete global popularity ranking; use highest directly checked official account per author, no platform totals. Approximate displayed counts stay approximate."
 }
