@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0-rc1 — 2026-12-29
+
+Separate fortune and color rankings, dated-access tiers, weekly rotation, family deduplication and a labeled monthly fallback.
+
 ## 0.6.2-rc1 — 2026-12-01 — global source expansion
 
 - Added Chinese-language Xiao Meng to daily and weekly rankings with official Facebook follower evidence and fixed alternate channels.

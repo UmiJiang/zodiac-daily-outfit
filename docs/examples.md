@@ -22,13 +22,13 @@ Fabric and detail are editorial styling choices filtered by weather, not claims 
 
 ## Current configuration behavior
 
-The package now supplies nonempty daily and weekly rankings. Execute them; do not retain the old null-ranking gate. If all valid target-date daily sources fail, check the target week's ranked sources before reporting missing color. A missing ranking in a damaged install is a configuration error, not evidence that every source failed.
+The package now supplies nonempty daily and weekly rankings. Execute them; do not retain the old null-ranking gate. If all valid target-date daily sources fail, check the target week's ranked sources then the target month before reporting missing color. A missing ranking in a damaged install is a configuration error, not evidence that every source failed.
 
 ## Required behavioral tests before claiming compatibility
 
 | Case | Expected behavior |
 |---|---|
-| Tomorrow, daily rank 1 eligible | Use that exact-date daily color, never jump to weekly |
+| Tomorrow, daily rank 1 eligible and unused | Use that exact-date daily color, never jump to weekly |
 | Daily rank 1 stale, rank 2 eligible | Record rank 1 failure; use rank 2; stop |
 | All daily fail, target-week source eligible | Use weekly reference and label it |
 | Weekly homepage stale | Check allowed target-week archive before rejecting |

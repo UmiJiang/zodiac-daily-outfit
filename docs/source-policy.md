@@ -1,13 +1,15 @@
-# 来源政策 / Source policy
+# 选源记录与复核
 
-运行依据：[来源标准](../references/source-registry.md)与[机器榜单](../references/source-candidates.json)，观察与证据见[核实记录](source-evidence.md)。
+当前顺序只读 [JSON](../references/source-candidates.json)，运行按 [来源标准](../references/source-registry.md)。[早期证据](source-evidence.md)中的粉丝榜已归档。
 
-锁定目标日→已发布日色榜依序查询→全部失败才查覆盖目标日的周色榜→首个合格即停。今天与明天规则一致，周色注明参考，不保证每日变化。
+2026-12-29 深圳时间，白羊座取样。日色第一档有[小孟的署名栏目](https://health.tvbs.com.tw/life/368408)和 [RSK 第二页](https://www.rsk.co.jp/horoscope/2nd.php)，均读到目标日及明确色名，按已核受众破同分。Prem 的日、周、[月](https://www.premastrologer.com/monthly-forecast.html)页面此次仅返回八月，证实栏目有月色，不能用于十二月。周色依次按可定位的[当周归档](https://shiitakeuranai.jp/weekly-horoscope/2026-12-28/aries/)、[上周署名文章](https://gingerweb.jp/trend/article/lifestyle/20261221-lucky-coloritem-221)、需读取社媒或节目、过期滚动页分档。末档中 Susyn 只有周主题色，排在明确幸运色之后。以上是小样本编辑判断，长期可用率和重复率未知。下次维护比较同一批日期的可读天数、具体建议及重复色系，再更新版本。
 
-Ranking version 2026-12-01.1 contains a verified eligible subset, ordered by directly checked official-account follower/subscriber snapshots. Daily: Prem Kumar Sharma, Xiao Meng, then Mitaki Masako. Weekly: Prem Kumar Sharma, Shiitake, Xiao Meng, Susyn Blair-Hunt, then Eight Sugiura. Rounded displayed counts remain approximate; publisher audiences are not substituted for author followers. Other global candidates remain pending, not runtime alternatives. This is not an exhaustive popularity or accuracy ranking.
+## 可复核选择
 
-作者的多个渠道有固定顺序；RSK首页和第二页分别核日期，不能将首页日期借给第二页。日色全部不合格才进入周色。验证颜色栏目能力不等于验证某天已更新。已发布榜单替换旧null配置，不再以null跳过查询。
+在包根运行 `python3 scripts/select_color.py`，通过标准输入传入 JSON。下例为模拟数据。
 
-Keep the source's horoscope date label aligned to the target calendar date. Do not relabel yesterday's US horoscope as today's Asian horoscope by converting time zones. Stable policy cannot guarantee identical fetched pages, model wording or styling.
+```json
+{"date":"2026-12-30","sign":"aries","history":[],"checks":{"daily/xiaomeng":{"failure":"目标日不可读，已重试"},"daily/mitaki":{"scope":"daily","sign":"aries","start":"2026-12-30","end":"2026-12-30","verified":true,"color":"酒红色","family":"红色","url":"https://example.org/test"}}}
+```
 
-A daily webpage can contain a weekly color. Susyn’s recurring weekly affirmation color is weekly-only; do not relabel it daily. Xiao Meng’s explicitly credited publisher columns are fixed same-author alternate channels, not independent astrologers or an authorization grant.
+按 next_check 逐个补入作者结果，再以完整输入重跑。仅同作者渠道核查完毕后填 failure。成功项的起止日为适用日，含首尾。周色用实际周范围，月色用自然月。family 用统一中文大色系，如“蓝色”，不能归类时用规范主色名。history 只放可见的其他日期成功结果。脚本不抓网页，作者、渠道、日期证据和色名翻译由执行者先核实。没有 Python 时沿用同一书面算法。

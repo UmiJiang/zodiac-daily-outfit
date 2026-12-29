@@ -32,12 +32,18 @@ def validate(root):
         ids=[c['id'] for c in data['candidates']]
         lookup={c['id']:c for c in data['candidates']}
         if len(ids)!=len(set(ids)):errors.append('Duplicate candidate ID')
+        ranks=data["published_rankings"]
+        if ranks.get("fortune") != {"daily":["annie","twins","mitaki","yasmin"],"weekly":["twins","shiitake"]}:
+            errors.append("Invalid fortune order")
+        if data.get("monthly_fallback") != ["prem"] or not lookup["prem"].get("monthly_channels") or lookup["prem"].get("monthly_color") != "verified":
+            errors.append("Invalid monthly fallback")
         for key,cap in [('daily_colors','daily_color'),('weekly_colors','weekly_color')]:
             rank=data['published_rankings'][key]
             if rank is None:
                 errors.append('Unpublished ranking: '+key);continue
             if not isinstance(rank,list) or not rank or len(rank)!=len(set(rank)):
                 errors.append('Invalid ranking: '+key);continue
+            if set(rank)!=set(data["tiers"][key]):errors.append("Ranking tier mismatch")
             expected=[]
             for sid in rank:
                 item=lookup.get(sid,{})
@@ -49,7 +55,7 @@ def validate(root):
                 if key=='daily_colors' and item.get('color_scope')=='weekly_theme_only':errors.append('Weekly theme used as daily color: '+sid)
                 channel_key='daily_channels' if key=='daily_colors' else 'weekly_channels'
                 if not item.get(channel_key):errors.append('Missing runtime channels: '+sid)
-                expected.append((-count,sid))
+                expected.append(((*data["tiers"][key].get(sid,[99,99]),-count,sid),sid))
             if len(expected)==len(rank) and [sid for _,sid in sorted(expected)]!=rank:errors.append('Wrong ranking order: '+key)
     except (ValueError,KeyError,TypeError,OSError) as exc:errors.append('Invalid source data: '+str(exc))
     return errors

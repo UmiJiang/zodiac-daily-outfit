@@ -1,18 +1,30 @@
 {
-  "schema_version": "0.6.2",
+  "schema_version": "0.7.0",
   "status": "published_verified_subset",
   "published_rankings": {
+    "fortune": {
+      "daily": [
+        "annie",
+        "twins",
+        "mitaki",
+        "yasmin"
+      ],
+      "weekly": [
+        "twins",
+        "shiitake"
+      ]
+    },
     "daily_colors": [
-      "prem",
       "xiaomeng",
-      "mitaki"
+      "mitaki",
+      "prem"
     ],
     "weekly_colors": [
-      "prem",
       "shiitake",
+      "eight",
       "xiaomeng",
-      "susyn",
-      "eight"
+      "prem",
+      "susyn"
     ]
   },
   "candidates": [
@@ -266,7 +278,11 @@
           "https://www.premastrologer.com/weekly-forecast.html"
         ],
         "sun_sign": "https://www.premastrologer.com/daily-forecast.html"
-      }
+      },
+      "monthly_color": "verified",
+      "monthly_channels": [
+        "https://www.premastrologer.com/monthly-forecast.html"
+      ]
     },
     {
       "id": "xiaomeng",
@@ -374,6 +390,47 @@
       "note": "Original-platform 2026-10-26 post explicitly says sun-sign weekly lucky colors and carries image cards. Browser showed cards, but sign/color text could not be read reliably. Raw image request returned 403. Do not infer color from image pixels, accept aggregators as original evidence, or bypass access limits. Follower evidence alone does not establish runtime eligibility."
     }
   ],
-  "ranking_version": "2026-12-01.1",
-  "ranking_scope": "Verified eligible subset, not a complete global popularity ranking; use highest directly checked official account per author, no platform totals. Approximate displayed counts stay approximate."
+  "ranking_version": "2026-12-29.1",
+  "ranking_scope": "Provisional editorial tiers based on dated access, specificity and repetition evidence. Audience breaks ties only.",
+  "monthly_fallback": [
+    "prem"
+  ],
+  "tiers": {
+    "daily_colors": {
+      "xiaomeng": [
+        0,
+        0
+      ],
+      "mitaki": [
+        0,
+        0
+      ],
+      "prem": [
+        1,
+        0
+      ]
+    },
+    "weekly_colors": {
+      "shiitake": [
+        0,
+        0
+      ],
+      "eight": [
+        1,
+        0
+      ],
+      "xiaomeng": [
+        2,
+        0
+      ],
+      "prem": [
+        3,
+        0
+      ],
+      "susyn": [
+        3,
+        1
+      ]
+    }
+  }
 }
