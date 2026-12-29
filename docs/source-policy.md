@@ -12,4 +12,4 @@
 {"date":"2026-12-30","sign":"aries","history":[],"checks":{"daily/xiaomeng":{"failure":"目标日不可读，已重试"},"daily/mitaki":{"scope":"daily","sign":"aries","start":"2026-12-30","end":"2026-12-30","verified":true,"color":"酒红色","family":"红色","url":"https://example.org/test"}}}
 ```
 
-按 next_check 逐个补入作者结果，再以完整输入重跑。仅同作者渠道核查完毕后填 failure。成功项的起止日为适用日，含首尾。周色用实际周范围，月色用自然月。family 用统一中文大色系，如“蓝色”，不能归类时用规范主色名。history 只放可见的其他日期成功结果。脚本不抓网页，作者、渠道、日期证据和色名翻译由执行者先核实。没有 Python 时沿用同一书面算法。
+按 next_check 逐个补入作者结果，再以完整输入重跑。仅同作者渠道核查完毕后填 failure。成功项的起止日为适用日，含首尾。周色用实际周范围，月色用自然月。family 用统一中文大色系，如“蓝色”，不能归类时用规范主色名。可选 shade 只填深或浅。对外只用 display_color。history 只放可见的其他日期成功结果。脚本不抓网页，作者、渠道、日期证据和色名翻译由执行者先核实。没有 Python 时沿用同一书面算法。

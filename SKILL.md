@@ -3,7 +3,7 @@ name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Offer text by default or an optional two-look image without people.
 license: MIT
 metadata:
-  version: 0.7.0-rc1
+  version: 0.7.1-rc1
 ---
 
 # Zodiac Daily Outfit
@@ -12,6 +12,8 @@ Use broad internal catalogs to return a small, practical result. Astrology is en
 
 ## Inputs and modes
 Require sun sign and city. Default to the city's local today; resolve tomorrow or another date to an absolute date before searching. Ask only about ambiguity. Preferences are optional; do not require photos, birth time, body measurements or a wardrobe inventory.
+
+At setup offer one optional clothing choice alongside mode, 男装 / 女装 / 不限. Use explicit menswear or womenswear requests, including a stated male or female wearer as a default when no cut is specified. Explicit clothing preferences take precedence. Unspecified means unrestricted. Never block a first result. Apply [profile](references/profile.md) to garment cut, details, small-item compatibility and both image looks. Keep source selection independent.
 
 Offer two modes on first use: **text (default)** saves output tokens and lets the user style the items; **image** adds one magazine-style board with two complete outfits, no people. Images require an available host tool and may consume extra credits or incur fees. A direct image request selects image mode. Otherwise deliver text without waiting for a mode answer, and mention the image option once. Reuse the conversation's mode; do not claim cross-session memory. See [profile](references/profile.md).
 
@@ -38,13 +40,13 @@ Use the user's language. Default Chinese labels:
 
 | 项目 | 今日建议 |
 |---|---|
-| 开运颜色 | 主选：{source color, optional approximate HEX}；备选：{common parent color family} |
+| 开运颜色 | {one everyday color name, optionally light or dark} |
 | 面料质地 | {one common material/category and optional attribute} |
 | 图案细节 | {one understandable detail} |
 | 开运穿搭 | {one accurate hero-item category} |
-| 开运小物 | {one suitable item; alternate only if needed} |
+| 开运小物 | {one practical item only} |
 
-The backup is a clothing substitute, not another lucky color or a required pairing. Label weekly or monthly fallback and unverified fields. Necessary source attribution and host citation rules apply; otherwise keep research logs out of the compact result. Text mode does not expand into a complete outfit.
+Render display_color only. Keep original color and family in evidence. Omit HEX and alternative colors. Label weekly or monthly fallback and unverified fields. Necessary source attribution and host citation rules apply; otherwise keep research logs out of the compact result. Text mode does not expand into a complete outfit.
 
 ## Image output and verification
 Reuse the selected evidence and recommendations. Read [image instructions](references/outfit-image.md) and [styling coordination](references/styling-coordination.md). Produce one image with two complete, coherent, person-free outfit collages and readable labels for color, fabric, detail, hero item and small item. Additional garments complete the looks; they are not new lucky items or colors.

@@ -58,3 +58,14 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual(select(self.req)["author"],"xiaomeng")
         self.req["history"] = [dict(date="2026-12-29",sign="aries",family="黄",scope="weekly",author="xiaomeng")]
         self.assertEqual(select(self.req)["author"],"prem")
+
+    def test_one_display_color_without_changing_evidence(self):
+        day = self.req["date"]
+        for raw, family, expected in [("酒红色","红色","深红色"), ("浅紫色","紫色","浅紫色"),
+                                      ("玫瑰色","粉色","粉色"), ("亮红色","红色","红色"),
+                                      ("ネイビー","蓝色","深蓝色"), ("薄紅色","粉色","浅粉色")]:
+            self.checks["daily/xiaomeng"] = dict(sample("daily",family,day,day),color=raw)
+            for style in ("男装","女装","不限"):
+                result = select(dict(self.req,style=style))
+                self.assertEqual((result["display_color"],result["color"],result["family"]),
+                                 (expected,raw,family))

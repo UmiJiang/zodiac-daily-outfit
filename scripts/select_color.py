@@ -8,6 +8,19 @@ from pathlib import Path
 DATA = json.loads((Path(__file__).resolve().parents[1]/"references/source-candidates.json").read_text())
 
 
+def display_color(row):
+    family = row["family"]
+    name = row["color"].rstrip("色")
+    shade = row.get("shade", "")
+    if shade not in ("深", "浅"):
+        shade = ""
+    if not shade and name.startswith(("深", "浅", "淡", "淺")):
+        shade = "深" if name.startswith("深") else "浅"
+    if not shade and name in ("酒红", "栗红", "藏蓝", "ネイビー", "薄紅"):
+        shade = "浅" if name == "薄紅" else "深"
+    return shade + family
+
+
 def select(request):
     day = date.fromisoformat(request["date"])
     sign = request["sign"]
@@ -55,7 +68,7 @@ def select(request):
                 trace.append([key, "missing or repeated color"])
                 continue
             return dict(date=day.isoformat(), sign=sign, scope=scope, author=author,
-                        color=row["color"], family=row["family"], url=row["url"], trace=trace)
+                        display_color=display_color(row), color=row["color"], family=row["family"], url=row["url"], trace=trace)
     return dict(unavailable=True, trace=trace)
 
 

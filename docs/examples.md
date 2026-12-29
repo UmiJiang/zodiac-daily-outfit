@@ -12,13 +12,17 @@ The following is invented test data for layout, not an expert's prediction, live
 
 | 项目 | 今日建议 |
 |---|---|
-| 开运颜色 | 主选：酒红；备选：红色 |
+| 开运颜色 | 深红色 |
 | 面料质地 | 棉麻，薄款 |
 | 图案细节 | 口袋细节 |
 | 开运穿搭 | 短袖衬衫 |
 | 开运小物 | 文件袋（收好已打印行程） |
 
 Fabric and detail are editorial styling choices filtered by weather, not claims that the reminder prescribes cotton-linen or pockets. The item is supported by the explicitly supplied paper itinerary; ordinary runtime must not invent that itinerary. If 文件袋 is not in the maintained catalog, replace it with a listed equivalent only if suitable; this fixture specifically demonstrates a user-supplied item, which the matching rules allow.
+
+## 同一份测试证据，切换穿搭方向
+
+沿用上面的模拟日期、行程和酒红色。男装可用深红色直身短袖衬衫，胸袋细节。女装可用深红色短袖罩衫，腰部抽褶。不限可用深红色短袖衬衫，翻领细节。携带打印行程的需求相同，小物均可保留用户指定的文件袋。若另有“途中小睡”的需求且不用文件袋，才比较眼罩与耳塞。
 
 ## Current configuration behavior
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1-rc1 — 2026-12-29
+
+Show one everyday color, support optional clothing preferences and expand portable items by use.
+
 ## 0.7.0-rc1 — 2026-12-29
 
 Separate fortune and color rankings, dated-access tiers, weekly rotation, family deduplication and a labeled monthly fallback.
