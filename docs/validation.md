@@ -1,6 +1,6 @@
 # Validation status / 验证状态
 
-Release candidate: 0.7.1-rc1, updated 2026-12-29.
+Release candidate: 0.7.2-rc1, updated 2026-12-29.
 
 | Check | Status |
 |---|---|

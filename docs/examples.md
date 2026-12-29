@@ -22,7 +22,7 @@ Fabric and detail are editorial styling choices filtered by weather, not claims 
 
 ## 同一份测试证据，切换穿搭方向
 
-沿用上面的模拟日期、行程和酒红色。男装可用深红色直身短袖衬衫，胸袋细节。女装可用深红色短袖罩衫，腰部抽褶。不限可用深红色短袖衬衫，翻领细节。携带打印行程的需求相同，小物均可保留用户指定的文件袋。若另有“途中小睡”的需求且不用文件袋，才比较眼罩与耳塞。
+沿用上面的模拟日期、行程和酒红色。男装可用深红色直身短袖衬衫，胸袋细节。女装可用深红色短袖罩衫，腰部抽褶。不限可用深红色短袖衬衫，翻领细节。携带打印行程的需求相同，小物均可保留用户指定的文件袋。
 
 ## Current configuration behavior
 
@@ -39,6 +39,9 @@ The package now supplies nonempty daily and weekly rankings. Execute them; do no
 | Missing horoscope year, unrelated current sidebar | Reject sidebar evidence |
 | Source item is jewelry box or incense | Reject unsuitable object; assess relevant listed candidates |
 | No known habit or activity | Do not invent drinking, reading or prolonged sun exposure |
+| Weather says exercise is suitable, horoscope says review plans | No exercise accessory |
+| Horoscope explicitly suggests walking, user wears a fitness band | One fitness band is eligible, no second watch |
+| User needs to tie hair back | One hair tie, regardless of clothing preference |
 | Text mode | One hero item, no complete head-to-toe outfit |
 | Image mode | Two looks on one image; same recommendations; inspect category, arrows and actual thickness |
 | Daily page repeats weekly Themes Color | Keep weekly scope; never use as daily color |

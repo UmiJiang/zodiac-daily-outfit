@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2-rc1 — 2026-12-29
+
+Return to ten everyday item groups, expand hair accessories and reserve fitness wearables for explicit exercise advice.
+
 ## 0.7.1-rc1 — 2026-12-29
 
 Show one everyday color, support optional clothing preferences and expand portable items by use.

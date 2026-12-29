@@ -3,7 +3,7 @@ name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Offer text by default or an optional two-look image without people.
 license: MIT
 metadata:
-  version: 0.7.1-rc1
+  version: 0.7.2-rc1
 ---
 
 # Zodiac Daily Outfit
@@ -29,7 +29,7 @@ Read [matching rules](references/matching-rules.md) and the relevant tables via 
 
 Filter explicit exclusions, weather and known context first. Choose fabric and detail independently; then check compatibility. Name one common fabric category, optionally one attribute, rather than only "lightweight". Do not make fixed keyword pairs such as gentleness = cotton + stripes, or caution = stripes. Unknown preferences neither prohibit ordinary items nor imply ownership or habits.
 
-Return one hero item from clothing, footwear, bags or wearable accessories, and one suitable everyday small item. Bags belong to the outfit pool. Direct author recommendations still require practical suitability: a household jewelry box or incense is not a default portable item. After rejecting a source item, consider candidates supported by the action, known context or preferences; only report unavailable if none is reasonable. Do not invent an activity to justify an item. Editorial associations are allowed but must not be described as expert prescriptions or proven effects.
+Return one hero item from clothing, footwear, bags or wearable accessories, and one suitable everyday small item. Bags belong to the outfit pool. Default to ordinary everyday carry. Never assume travel, garment care, workouts or grooming routines. Only consider a sports watch or fitness band as the small item when the selected horoscope explicitly recommends exercise and the reminder retains it. A weather activity index alone cannot trigger this. Use the same filter in image mode. Direct author recommendations still require practical suitability: a household jewelry box or incense is not a default portable item. After rejecting a source item, consider candidates supported by the action, known context or preferences; only report unavailable if none is reasonable. Do not invent an activity to justify an item. Editorial associations are allowed but must not be described as expert prescriptions or proven effects.
 
 ## Text output
 Use the user's language. Default Chinese labels:
