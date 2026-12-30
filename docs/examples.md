@@ -24,6 +24,16 @@ Fabric and detail are editorial styling choices filtered by weather, not claims 
 
 沿用上面的模拟日期、行程和酒红色。男装可用深红色直身短袖衬衫，胸袋细节。女装可用深红色短袖罩衫，腰部抽褶。不限可用深红色短袖衬衫，翻领细节。携带打印行程的需求相同，小物均可保留用户指定的文件袋。
 
+## Small-item checks
+
+| Fixed input | Expected decision |
+|---|---|
+| Sort loose objects today, using a canvas tote | A pouch directly helps sort objects and takes precedence over a decorative charm |
+| Review a goal, confirmed rain and a walk outside | Choose an umbrella for the walk even if jewelry would match |
+| Review a goal, green knit cardigan with small buttons, no activity specified | A small smooth silver ear clip contrasts with soft knit and repeats the scale of the buttons |
+| Same cardigan, no jewelry, no other supported option | Leave the item unavailable instead of assuming a hairstyle |
+| Avoid complaints, denim jacket with contrast stitching | A contrast-stitched leather bracelet can echo the seams. A hairband cannot block complaints |
+
 ## Current configuration behavior
 
 The package now supplies nonempty daily and weekly rankings. Execute them; do not retain the old null-ranking gate. If all valid target-date daily sources fail, check the target week's ranked sources then the target month before reporting missing color. A missing ranking in a damaged install is a configuration error, not evidence that every source failed.

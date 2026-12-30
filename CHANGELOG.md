@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.3-rc1 — 2026-12-30
+
+Check everyday items against the suggested action, known conditions and visible outfit details in that order.
+
 ## 0.7.2-rc1 — 2026-12-29
 
 Return to ten everyday item groups, expand hair accessories and reserve fitness wearables for explicit exercise advice.

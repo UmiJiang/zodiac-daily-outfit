@@ -3,7 +3,7 @@ name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Offer text by default or an optional two-look image without people.
 license: MIT
 metadata:
-  version: 0.7.2-rc1
+  version: 0.7.3-rc1
 ---
 
 # Zodiac Daily Outfit
@@ -29,7 +29,7 @@ Read [matching rules](references/matching-rules.md) and the relevant tables via 
 
 Filter explicit exclusions, weather and known context first. Choose fabric and detail independently; then check compatibility. Name one common fabric category, optionally one attribute, rather than only "lightweight". Do not make fixed keyword pairs such as gentleness = cotton + stripes, or caution = stripes. Unknown preferences neither prohibit ordinary items nor imply ownership or habits.
 
-Return one hero item from clothing, footwear, bags or wearable accessories, and one suitable everyday small item. Bags belong to the outfit pool. Default to ordinary everyday carry. Never assume travel, garment care, workouts or grooming routines. Only consider a sports watch or fitness band as the small item when the selected horoscope explicitly recommends exercise and the reminder retains it. A weather activity index alone cannot trigger this. Use the same filter in image mode. Direct author recommendations still require practical suitability: a household jewelry box or incense is not a default portable item. After rejecting a source item, consider candidates supported by the action, known context or preferences; only report unavailable if none is reasonable. Do not invent an activity to justify an item. Editorial associations are allowed but must not be described as expert prescriptions or proven effects.
+Return one hero item from clothing, footwear, bags or wearable accessories, and one suitable everyday small item. Bags belong to the outfit pool. Default to ordinary everyday carry. Never assume travel, garment care, workouts or grooming routines. Only consider a sports watch or fitness band as the small item when the selected horoscope explicitly recommends exercise and the reminder retains it. A weather activity index alone cannot trigger this. Use the same filter in image mode. Direct author recommendations still require practical suitability: a household jewelry box or incense is not a default portable item. After filtering, prefer an eligible item explicitly named by the selected fortune source, then the selected color source. Otherwise use the first supported match in order: direct help with a concrete action, a practical need from verified conditions, then a visible styling connection to the selected look. Identify the action, condition or pair of visible features internally. Reject symbolic wordplay and gender assumptions. Return one item or mark unavailable if none qualifies. Do not invent an activity to justify an item. Editorial associations are allowed but must not be described as expert prescriptions or proven effects.
 
 ## Text output
 Use the user's language. Default Chinese labels:
@@ -44,7 +44,7 @@ Use the user's language. Default Chinese labels:
 | 面料质地 | {one common material/category and optional attribute} |
 | 图案细节 | {one understandable detail} |
 | 开运穿搭 | {one accurate hero-item category} |
-| 开运小物 | {one practical item only} |
+| 开运小物 | {one everyday item or wearable only} |
 
 Render display_color only. Keep original color and family in evidence. Omit HEX and alternative colors. Label weekly or monthly fallback and unverified fields. Necessary source attribution and host citation rules apply; otherwise keep research logs out of the compact result. Text mode does not expand into a complete outfit.
 
