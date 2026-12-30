@@ -6,7 +6,9 @@
 
 A small daily decision aid: a short horoscope reminder, a source-backed lucky color when available, one material, one detail, one outfit item and one everyday small item.
 
-**v0.7.5-rc1 public preview**. Three independent rankings prioritize dated access, then specificity and repetition, with audience as a tie-breaker. Cross-agent validation is pending. Astrology is entertainment.
+> Prefer the color checked on the day. Some daily colors appear only that morning. Treat tomorrow’s color as a preview and check again before heading out.
+
+**v0.7.6-rc1 public preview**. Three independent rankings prioritize dated access, then specificity and repetition, with audience as a tie-breaker. Cross-agent validation is pending. Astrology is entertainment.
 
 ## Why I made this
 
@@ -42,7 +44,7 @@ Provide a sun sign and city for a short text brief. The date defaults to local t
 
 1. Obtain the release folder or ZIP and extract it as `zodiac-daily-outfit/`.
 2. Import that folder using your agent's supported skill installation mechanism. Preserve `references/` beside `SKILL.md`; a single pasted Markdown file loses supporting resources.
-3. Start a fresh conversation and ask the agent to use `zodiac-daily-outfit`. Verify the loaded version is `0.7.5-rc1` and ask the sample request above.
+3. Start a fresh conversation and ask the agent to use `zodiac-daily-outfit`. Verify the loaded version is `0.7.6-rc1` and ask the sample request above.
 4. On hosts without skill support, attach the full folder if supported and explicitly ask the agent to read the entrypoint and routed references. This fallback has not been compatibility-tested.
 
 Repository: [UmiJiang/zodiac-daily-outfit](https://github.com/UmiJiang/zodiac-daily-outfit). Download the whole repository, then rename the extracted directory to `zodiac-daily-outfit` to match the skill identifier. The folder name and skill identifier are both `zodiac-daily-outfit`. Consult your host's official installation documentation. Never assume a Markdown upload automatically installed every reference.

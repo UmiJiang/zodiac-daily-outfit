@@ -19,6 +19,27 @@ class SelectionTests(unittest.TestCase):
             for author in DATA["published_rankings"][scope+"_colors"]:
                 self.checks[scope+"/"+author] = self.fail
 
+    def test_day_of_replaces_weekly_preview(self):
+        self.exhausted()
+        self.req["preview"] = True
+        self.checks["weekly/shiitake"] = sample("weekly", "蓝色")
+        preview = select(self.req)
+        self.assertTrue(preview["preview"])
+        self.assertEqual(preview["scope"], "weekly")
+        self.req.update(history=[preview], preview=False)
+        day = self.req["date"]
+        self.checks["daily/xiaomeng"] = sample("daily", "橙色", day, day)
+        result = select(self.req)
+        self.assertFalse(result["preview"])
+        self.assertEqual((result["scope"],result["display_color"]), ("daily","橙色"))
+
+    def test_tomorrow_does_not_displace_today(self):
+        day = self.req["date"]
+        self.req["history"] = [dict(date="2026-12-31", sign="aries", scope="daily",
+                                    family="橙色", preview=True)]
+        self.checks["daily/xiaomeng"] = sample("daily", "橙色", day, day)
+        self.assertEqual(select(self.req)["display_color"], "橙色")
+
     def test_do_not_skip_unchecked(self):
         self.checks["daily/mitaki"] = sample("daily","红",self.req["date"],self.req["date"])
         self.assertEqual(select(self.req)["next_check"], "daily/xiaomeng")

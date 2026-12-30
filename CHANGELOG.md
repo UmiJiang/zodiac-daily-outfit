@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.6-rc1 — 2026-12-30
+
+Show a single same-day reminder with tomorrow’s preview. Recheck ranked daily sources on the day and replace provisional results.
+
 ## 0.7.5-rc1 — 2026-12-30
 
 Give a text brief without a mode prompt. A single carried object can supply the lucky color. Image guidance is archived.

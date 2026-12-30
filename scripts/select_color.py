@@ -28,7 +28,7 @@ def select(request):
     previous = None
     for row in request.get("history", []):
         when = date.fromisoformat(row["date"])
-        if row["sign"] != sign or when == day:
+        if row["sign"] != sign or when == day or (when > day and row.get("preview") is True):
             continue
         if when.isocalendar()[:2] == day.isocalendar()[:2] or abs((day-when).days) == 1:
             used.add(row["family"])
@@ -68,6 +68,7 @@ def select(request):
                 trace.append([key, "missing or repeated color"])
                 continue
             return dict(date=day.isoformat(), sign=sign, scope=scope, author=author,
+                        preview=request.get("preview") is True,
                         display_color=display_color(row), color=row["color"], family=row["family"], url=row["url"], trace=trace)
     return dict(unavailable=True, trace=trace)
 

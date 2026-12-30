@@ -3,7 +3,7 @@ name: zodiac-daily-outfit
 description: Give concise daily outfit inspiration for a sun sign, city and date, with source-backed lucky colors and weather-aware styling. Return a short text brief.
 license: MIT
 metadata:
-  version: 0.7.5-rc1
+  version: 0.7.6-rc1
 ---
 
 # Zodiac Daily Outfit
@@ -20,7 +20,7 @@ Give text only. Skip mode selection and ignore earlier image preferences. Do not
 ## Select evidence first
 Read [source policy](references/source-registry.md) and [candidate data](references/source-candidates.json) before source selection. This policy is authoritative for routing and ranking; research notes and chat history are not runtime authorities.
 
-For every date use the independent fortune, daily color and weekly color orders in JSON (2026-12-29.1). Try exact-date daily colors first. Only after exhaustion rotate weekly authors by target weekday, then check the explicit monthly fallback. Skip known duplicate families as defined in the source policy. Label weekly and monthly scope. For tomorrow suggest checking again on the day for fuller coverage. Use the [selector](scripts/select_color.py) with [checked evidence](docs/source-policy.md) where possible. No history means no verified uniqueness across sessions.
+For every date use the independent fortune, daily color and weekly color orders in JSON (2026-12-29.1). Try exact-date daily colors first. Only after exhaustion rotate weekly authors by target weekday, then check the explicit monthly fallback. Skip known duplicate families as defined in the source policy. Label weekly and monthly scope. When a request includes tomorrow, show this once above the results in the user's language: “选颜色优先看当天。部分日色当天才公布，明天的先作参考，出门前再查更准。” Accuracy refers only to matching published daily colors. Label tomorrow 明日预览 and put today first in a comparison. On the target day repeat the ranked checks from the start, replacing any preview for that date. Never let a later preview block today's color. A preview is not a scheduled refresh. Use the [selector](scripts/select_color.py) with [checked evidence](docs/source-policy.md) where possible. No history means no verified uniqueness across sessions.
 
 Fortune text has its own editorial order in the source policy. Select the first eligible source, then summarize its first applicable concrete action within 50 Chinese characters (or a similarly short sentence in the user's language). Retain its object and action; do not combine authors or substitute generic reassurance. Colors are separately sourced, not inferred from the reminder. A color in a daily page’s explicitly weekly theme remains weekly; source-page frequency does not override field scope. Verify dates in the relevant horoscope body or its metadata, not unrelated sidebar dates. Keep concise evidence records in the conversation; never reconstruct unperformed searches.
 
