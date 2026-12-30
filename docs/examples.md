@@ -34,6 +34,16 @@ Fabric and detail are editorial styling choices filtered by weather, not claims 
 | Same cardigan, no jewelry, no other supported option | Leave the item unavailable instead of assuming a hairstyle |
 | Avoid complaints, denim jacket with contrast stitching | A contrast-stitched leather bracelet can echo the seams. A hairband cannot block complaints |
 
+## Comparing everyday items and accessories
+
+| Same look, different evidence | Decision |
+|---|---|
+| Canvas shoulder bag and several loose items | A pouch keeps them together and transfers in one motion |
+| Same bag, user carries only one object | The pouch loses its purpose. Reconsider the visible design or leave the field unavailable |
+| Tailored jacket, one card to carry and no bulky wallet wanted | A slim card holder preserves the jacket line |
+| Same jacket with no carrying requirement | Do not invent cards or pockets. A lapel pin can work when the cut supports it |
+| Advice mentions setting boundaries, no audio or noise context | Do not promote earphones as a way to manage criticism |
+
 ## Current configuration behavior
 
 The package now supplies nonempty daily and weekly rankings. Execute them; do not retain the old null-ranking gate. If all valid target-date daily sources fail, check the target week's ranked sources then the target month before reporting missing color. A missing ranking in a damaged install is a configuration error, not evidence that every source failed.

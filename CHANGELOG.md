@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.4-rc1 — 2026-12-30
+
+Compare ordinary carry options with decorative accessories using access, bulk and visible design. Keep the strongest match even when categories repeat.
+
 ## 0.7.3-rc1 — 2026-12-30
 
 Check everyday items against the suggested action, known conditions and visible outfit details in that order.
