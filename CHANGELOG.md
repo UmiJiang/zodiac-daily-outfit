@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.5-rc1 — 2026-12-30
+
+Give a text brief without a mode prompt. A single carried object can supply the lucky color. Image guidance is archived.
+
 ## 0.7.4-rc1 — 2026-12-30
 
 Compare ordinary carry options with decorative accessories using access, bulk and visible design. Keep the strongest match even when categories repeat.

@@ -1,6 +1,6 @@
 # Validation status / 验证状态
 
-Release candidate: 0.7.4-rc1, updated 2026-12-30.
+Release candidate: 0.7.5-rc1, updated 2026-12-30.
 
 | Check | Status |
 |---|---|
@@ -12,8 +12,7 @@ Release candidate: 0.7.4-rc1, updated 2026-12-30.
 | Official skill-creator validator | Not run successfully: current Python lacks PyYAML |
 | Fresh installation into another agent | Not tested for this candidate |
 | Live daily/weekly color selection | Ranking metadata published; rolling-page/dated-source observations documented; independent live cross-agent test pending |
-| Text/image behavioral cases | Acceptance cases documented; independent runs pending |
-| Image visual inspection | No image generated for this candidate |
+| Text brief | Color placement and first-use examples reviewed. Independent runs pending |
 | GitHub publication | Public preview repository: UmiJiang/zodiac-daily-outfit; not a validated stable release |
 
 Earlier Cue results revealed source, date, mode and small-item failures. They are problem evidence, not a passing compatibility test for this release. No screenshots or private transcripts are bundled.

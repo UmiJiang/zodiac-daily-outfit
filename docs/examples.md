@@ -63,7 +63,7 @@ The package now supplies nonempty daily and weekly rankings. Execute them; do no
 | Horoscope explicitly suggests walking, user wears a fitness band | One fitness band is eligible, no second watch |
 | User needs to tie hair back | One hair tie, regardless of clothing preference |
 | Text mode | One hero item, no complete head-to-toe outfit |
-| Image mode | Two looks on one image; same recommendations; inspect category, arrows and actual thickness |
+| Green card holder inside a bag, no green clothing | Accept it. Keep the garment and selected small item unchanged. No mode question or image offer |
 | Daily page repeats weekly Themes Color | Keep weekly scope; never use as daily color |
 | Author profile has many followers but image color unreadable | Keep pending; popularity alone does not establish color eligibility |
 | Source changes between hosts | Explain evidence differences; do not claim identical results |

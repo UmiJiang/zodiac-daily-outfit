@@ -1,10 +1,10 @@
 ---
 name: Runtime discrepancy / 运行差异
-about: Report source selection, output or image-label problems
+about: Report source selection, or daily text output problems
 ---
 
 Package version:
-Host agent and mode:
+Host agent:
 Target date and timezone:
 Sign and city:
 Expected rule:
